@@ -15,7 +15,8 @@ id |name                    |classId |description                               
 74 |Touched by death        |1       |whenever someone in your care dies, you get +1weird (max +3)                                                                                                                                                                                                   |
 
 or 
-> select * from AWClasses ; 
+> SELECT * FROM viewAWClass 
+
 id |name       |description                                                                                                                                                                                                                                                    |
 ---|-----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 1  |Angel      |When you’re lying in the dust of Apocalypse World guts aspilled, for whom do you pray? the gods? they’re long gone. Your beloved comrades? Fuckers all, or you wouldn’t be here to begin with. Your precious old mother? She’s a darling but she can’t put an  |
