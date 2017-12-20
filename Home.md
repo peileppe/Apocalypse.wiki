@@ -3,7 +3,7 @@
 The goal of this repository is to translate **Apocalypse World** ruleset into a series of sql table
 that could be queried like this 
 
-> select id, name, classid, description from AWMoves where classid=1 ; 
+`select id, name, classid, description from AWMoves where classid=1 ; `
 
 id |name                    |classId |description                                                                                                                                                                                                                                                    |
 ---|------------------------|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -15,7 +15,7 @@ id |name                    |classId |description                               
 74 |Touched by death        |1       |whenever someone in your care dies, you get +1weird (max +3)                                                                                                                                                                                                   |
 
 or 
-> SELECT * FROM viewAWClass 
+`SELECT * FROM viewAWClass `
 
 id |name       |description                                                                                                                                                                                                                                                    |
 ---|-----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
