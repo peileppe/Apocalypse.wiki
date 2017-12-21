@@ -1,7 +1,7 @@
 # Goal
 
-The goal of this repository is to translate **Apocalypse World** ruleset into a series of sql table
-that could be queried like this 
+The goal of this repository is to translate **Apocalypse World** ruleset into a series of sql tables
+that could be queried like this: 
 
 `SELECT id, name, classid, description FROM AWMoves where classid=1 ; `
 
