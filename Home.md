@@ -14,7 +14,7 @@ id |name                    |classId |description                               
 69 |Sixth sense             |1       |when you open your brain to the world’s psychic maelstrom, roll+sharp instead of roll+weird.                                                                                                                                                                   |
 74 |Touched by death        |1       |whenever someone in your care dies, you get +1weird (max +3)                                                                                                                                                                                                   |
 
-`SELECT * FROM viewAWClass ;`
+`SELECT * FROM viewAWClasses ;`
 
 id |name       |description                                                                                                                                                                                                                                                    |
 ---|-----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
