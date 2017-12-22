@@ -1,3 +1,12 @@
+`SELECT id, name, basicLook, CampaignLook, class`
+`FROM viewAWCharacter;`
+
+id |name    |basicLook |CampaignLook |class      |
+---|--------|----------|-------------|-----------|
+1  |Angela  |Kind Face |Compact body |Angel      |
+2  |EffJay  |brutal    |rugged       |Gunlugger  |
+3  |October |muscular  |rough        |Battlebabe |
+
 `SELECT id, name, "name:1", description`
 `FROM viewAWCharacterMoves;`
 
